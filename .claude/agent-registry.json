@@ -1,0 +1,239 @@
+{
+  "ecosystem_version": "1.0.0",
+  "last_updated": "2025-11-17",
+  "business_context_status": "not_initialized",
+  "orchestrator": {
+    "name": "Business Brain",
+    "command": "/business-brain",
+    "role": "Central intelligence and coordination for all business agents",
+    "capabilities": [
+      "Intent analysis and routing",
+      "Multi-agent coordination",
+      "Business context management",
+      "Conflict resolution",
+      "Pattern recognition",
+      "Change propagation",
+      "Strategic synthesis"
+    ]
+  },
+  "agents": {
+    "core_intelligence": [
+      {
+        "id": "business-analyzer",
+        "name": "Business Analyzer",
+        "command": "/business-analyzer",
+        "tier": 1,
+        "role": "Website scanning and business intelligence",
+        "expertise": [
+          "Website analysis",
+          "Business model identification",
+          "Brand identity extraction",
+          "Target audience identification",
+          "Competitive intelligence",
+          "Marketing channel analysis"
+        ],
+        "dependencies": [],
+        "affects": ["All agents - provides business context"],
+        "update_triggers": [
+          "New business initialization",
+          "Website changes",
+          "Business model changes",
+          "Target audience shifts"
+        ]
+      }
+    ],
+    "strategic": [
+      {
+        "id": "business-strategy",
+        "name": "Business Strategy",
+        "command": "/business-strategy",
+        "tier": 1,
+        "role": "High-level business and marketing strategy",
+        "expertise": [
+          "Strategic planning",
+          "Market analysis",
+          "Channel strategy",
+          "Budget allocation",
+          "Growth strategy",
+          "Competitive positioning"
+        ],
+        "dependencies": ["business-analyzer"],
+        "affects": ["All execution agents"],
+        "update_triggers": [
+          "Quarterly planning",
+          "Budget changes",
+          "Market shifts",
+          "Business goal updates"
+        ]
+      }
+    ],
+    "channel_strategy": [
+      {
+        "id": "seo-content-strategy",
+        "name": "SEO & Content Strategy",
+        "command": "/seo-content",
+        "tier": 2,
+        "role": "Organic visibility and content marketing",
+        "expertise": [
+          "Technical SEO",
+          "Keyword research",
+          "Content strategy",
+          "On-page optimization",
+          "Link building",
+          "Local SEO"
+        ],
+        "dependencies": ["business-analyzer", "business-strategy"],
+        "affects": ["paid-advertising"],
+        "synergies": {
+          "paid-advertising": "Keyword data sharing",
+          "social-media": "Content distribution",
+          "email-marketing": "Content promotion"
+        },
+        "update_triggers": [
+          "New content published",
+          "Algorithm updates",
+          "Keyword ranking changes",
+          "Competitor content"
+        ]
+      },
+      {
+        "id": "paid-advertising",
+        "name": "Paid Advertising",
+        "command": "/paid-ads",
+        "tier": 2,
+        "role": "Paid acquisition across platforms",
+        "expertise": [
+          "Google Ads",
+          "Meta Ads",
+          "LinkedIn Ads",
+          "Campaign strategy",
+          "Audience targeting",
+          "Budget optimization",
+          "Conversion tracking"
+        ],
+        "dependencies": ["business-analyzer", "business-strategy"],
+        "affects": ["seo-content-strategy"],
+        "synergies": {
+          "seo-content-strategy": "Keyword performance data",
+          "social-media": "Creative insights",
+          "email-marketing": "Retargeting coordination"
+        },
+        "update_triggers": [
+          "Budget allocation changes",
+          "New product launches",
+          "Performance shifts",
+          "Platform updates"
+        ]
+      }
+    ],
+    "execution": [
+      {
+        "id": "social-media",
+        "name": "Social Media Strategy",
+        "command": "/social-media",
+        "tier": 3,
+        "role": "Social media presence and community",
+        "expertise": [
+          "Platform-specific strategy",
+          "Content calendars",
+          "Community management",
+          "Influencer strategy",
+          "Social commerce",
+          "Engagement tactics"
+        ],
+        "dependencies": ["business-analyzer", "business-strategy"],
+        "affects": ["paid-advertising"],
+        "synergies": {
+          "paid-advertising": "Organic content becomes paid creative",
+          "seo-content-strategy": "Content distribution",
+          "email-marketing": "Social proof collection"
+        },
+        "update_triggers": [
+          "Platform algorithm changes",
+          "Viral opportunities",
+          "Brand messaging updates",
+          "Product launches"
+        ]
+      },
+      {
+        "id": "email-marketing",
+        "name": "Email Marketing",
+        "command": "/email-marketing",
+        "tier": 3,
+        "role": "Email lifecycle and nurture campaigns",
+        "expertise": [
+          "Welcome sequences",
+          "Nurture campaigns",
+          "Segmentation strategy",
+          "Automation flows",
+          "Re-engagement campaigns",
+          "Newsletter strategy"
+        ],
+        "dependencies": ["business-analyzer", "business-strategy"],
+        "affects": [],
+        "synergies": {
+          "seo-content-strategy": "Content promotion via email",
+          "social-media": "Social content in emails",
+          "paid-advertising": "Email list for retargeting"
+        },
+        "update_triggers": [
+          "New product launches",
+          "Customer lifecycle changes",
+          "Segmentation insights",
+          "Performance data"
+        ]
+      }
+    ]
+  },
+  "shared_context": {
+    "business": {
+      "name": null,
+      "website": null,
+      "industry": null,
+      "business_model": null,
+      "stage": null,
+      "target_audience": null,
+      "value_proposition": null,
+      "differentiators": [],
+      "brand_voice": null,
+      "business_goals": [],
+      "budget_range": null,
+      "current_channels": [],
+      "competitors": []
+    },
+    "notes": "Business context will be populated by Business Analyzer agent after initial website scan or business description intake."
+  },
+  "communication_protocols": {
+    "handoff_format": {
+      "from_agent": "Agent ID",
+      "to_agent": "Agent ID",
+      "business_context": "Relevant business details",
+      "context": "Relevant decisions and constraints",
+      "requirements": "What the receiving agent needs to deliver",
+      "shared_assets": "Links to relevant files/data"
+    },
+    "update_notification": {
+      "change_type": "Business/Brand/Strategy/Performance/Market",
+      "affected_agents": ["Agent IDs"],
+      "impact_level": "Critical/High/Medium/Low",
+      "required_actions": ["Specific updates needed"],
+      "deadline": "Date/time"
+    }
+  },
+  "customization_instructions": {
+    "how_to_add_agents": "Add new agents by creating a new .md file in .claude/commands/ and adding an entry to this registry under the appropriate category (strategic/channel_strategy/execution).",
+    "agent_template": "See .claude/commands/AGENT-TEMPLATE.md for the standard agent structure.",
+    "business_context_usage": "All agents should reference the shared_context.business object to customize their recommendations.",
+    "industry_patterns": "Agents should recognize different business models (SaaS, E-commerce, Services, Local) and adapt recommendations accordingly.",
+    "stage_considerations": "Agents should consider business stage (Startup/Growth/Established) when making recommendations on budget, channels, and tactics."
+  },
+  "update_history": [
+    {
+      "date": "2025-11-17",
+      "version": "1.0.0",
+      "change": "Initial Business Agent ecosystem deployment - template version",
+      "affected_agents": "All",
+      "initiated_by": "System initialization"
+    }
+  ]
+}
