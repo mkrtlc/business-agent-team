@@ -48,37 +48,138 @@ Unlike generic AI that provides one-size-fits-all advice, this system:
 - Go-to-market planning
 - Competitive strategy
 
-#### 4. **Channel Strategy Agents**
+#### 4. **Content & Email Marketing Agents**
+
+**Newsletter Creator Agent** (`/newsletter-creator`)
+- Newsletter strategy and positioning
+- Content creation and calendars
+- Subscriber growth tactics
+- Monetization strategies
+- Performance optimization
+
+**Email Copywriter Agent** (`/email-copywriter`)
+- Email campaign copywriting
+- Welcome and nurture sequences
+- Promotional email copy
+- A/B testing strategies
+- Conversion optimization
+
+**Persona-Based Content Generator** (`/persona-content-generator`)
+- Audience persona development
+- Persona-specific content creation
+- Multi-persona content strategy
+- Language and tone adaptation
+- Personalization at scale
+
+**Topical Authority Builder** (`/topical-authority`)
+- Topic cluster architecture
+- Pillar content strategy
+- Authority building roadmap
+- E-E-A-T optimization
+- Comprehensive content planning
+
+#### 5. **SEO & Organic Growth Agents**
 
 **SEO & Content Strategy Agent** (`/seo-content`)
-- Technical SEO recommendations
-- Keyword research and strategy
-- Content planning and calendars
-- Link building strategy
+- Overall SEO strategy
+- Keyword research and planning
+- Content calendars
+- Technical SEO guidance
 - Local SEO (for local businesses)
 
+**On-Page SEO Optimizer** (`/on-page-seo`)
+- Title and meta optimization
+- Content structure optimization
+- Technical on-page elements
+- Schema markup
+- User experience optimization
+
+**Backlink Outreach Agent** (`/backlink-outreach`)
+- Link opportunity identification
+- Outreach campaign design
+- Linkable asset strategy
+- Relationship building
+- Link acquisition tracking
+
+#### 6. **Paid Advertising Agents**
+
+**Paid Advertising Brain** (`/paid-advertising-brain`)
+- Multi-platform orchestration
+- Budget allocation strategy
+- Platform coordination
+- Performance monitoring
+- Testing framework
+
 **Paid Advertising Agent** (`/paid-ads`)
-- Multi-platform ad strategy (Google, Meta, LinkedIn, etc.)
-- Campaign structure and setup
-- Audience targeting recommendations
-- Budget allocation and bidding
+- General paid advertising strategy
+- Platform selection
+- Campaign planning
+- Budget recommendations
+
+**Meta Ads Architect** (`/meta-ads-architect`)
+- Facebook & Instagram advertising
+- Campaign structure
+- Audience targeting
 - Creative strategy
+- Conversion optimization
 
-#### 5. **Execution Agents**
+**Google Ads Architect** (`/google-ads-architect`)
+- Search, Shopping, Display, YouTube
+- Performance Max campaigns
+- Smart bidding strategies
+- Keyword management
+- Quality Score optimization
 
-**Social Media Strategy Agent** (`/social-media`)
-- Platform-specific strategy
-- Content calendars
-- Community management
-- Influencer strategy
-- Social commerce
+**Apple Search Ads Optimizer** (`/apple-search-ads`)
+- iOS app user acquisition
+- Keyword strategy
+- Custom product pages
+- Creative optimization
+- Bid management
 
-**Email Marketing Agent** (`/email-marketing`)
-- Welcome sequences
-- Nurture campaigns
-- Segmentation strategy
-- Automation flows
-- Re-engagement campaigns
+**PMax Creative Generator** (`/pmax-creative-generator`)
+- Performance Max asset creation
+- Headline and description writing
+- Image specifications
+- Video concepts
+- Asset performance optimization
+
+**Ad Creative Brainstormer** (`/ad-creative-brainstormer`)
+- Creative concept development
+- Platform-specific ideation
+- Testing frameworks
+- Hook and angle generation
+- Visual direction
+
+#### 7. **Social Media Agents**
+
+**LinkedIn Authority Agent** (`/linkedin-authority`)
+- Profile optimization
+- Thought leadership content
+- Engagement strategy
+- Network growth
+- Lead generation
+
+**Twitter Growth Brain** (`/twitter-growth`)
+- Profile and content strategy
+- Growth tactics
+- Engagement optimization
+- Viral tweet engineering
+- Monetization approach
+
+**TikTok Trend Mapper** (`/tiktok-trend-mapper`)
+- Trend identification
+- Trend adaptation for business
+- Content strategy
+- Algorithm optimization
+- Community building
+
+**Comment & DM Engagement Agent** (`/comment-dm-engagement`)
+- Strategic comment engagement
+- DM conversation strategies
+- Relationship nurturing
+- Conversion tactics
+- Multi-platform engagement
 
 ### Configuration & Documentation
 

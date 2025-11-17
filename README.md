@@ -81,17 +81,36 @@ The Business Brain will:
 ### Core Intelligence
 - **`/business-brain`** - Central orchestrator that coordinates all agents
 - **`/business-analyzer`** - Scans websites and creates business profiles
+- **`/run`** - Launch the Business Analyzer to analyze a website
 
 ### Strategic Layer
 - **`/business-strategy`** - High-level business and marketing strategy
 
-### Channel Strategy
-- **`/seo-content`** - SEO and organic content marketing strategy
-- **`/paid-ads`** - Paid advertising across all platforms
+### Content & Email Marketing
+- **`/newsletter-creator`** - Newsletter strategy, content creation, and growth
+- **`/email-copywriter`** - Email campaign copywriting and sequences
+- **`/persona-content-generator`** - Persona-based content creation
+- **`/topical-authority`** - Topic cluster strategy and authority building
 
-### Execution Layer
-- **`/social-media`** - Social media strategy and content
-- **`/email-marketing`** - Email lifecycle and campaigns
+### SEO & Organic Growth
+- **`/seo-content`** - SEO and organic content marketing strategy
+- **`/on-page-seo`** - On-page SEO optimization and technical elements
+- **`/backlink-outreach`** - Backlink acquisition and outreach strategies
+
+### Paid Advertising
+- **`/paid-advertising-brain`** - Multi-platform paid advertising orchestration
+- **`/paid-ads`** - Paid advertising across all platforms (general)
+- **`/meta-ads-architect`** - Facebook and Instagram advertising specialist
+- **`/google-ads-architect`** - Google Ads (Search, Shopping, PMax, Display)
+- **`/apple-search-ads`** - iOS app user acquisition specialist
+- **`/pmax-creative-generator`** - Performance Max creative asset creation
+- **`/ad-creative-brainstormer`** - Creative ideation across all platforms
+
+### Social Media
+- **`/linkedin-authority`** - LinkedIn thought leadership and networking
+- **`/twitter-growth`** - Twitter/X audience growth and engagement
+- **`/tiktok-trend-mapper`** - TikTok trend identification and content strategy
+- **`/comment-dm-engagement`** - Social engagement and DM strategies
 
 ## 📖 How It Works
 
