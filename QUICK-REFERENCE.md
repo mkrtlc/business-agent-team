@@ -11,15 +11,47 @@
 
 ## 🤖 Available Agents
 
-| Agent | Command | Best For | Time |
-|-------|---------|----------|------|
-| **Business Brain** | `/business-brain` | Complex requests, multi-agent coordination | Instant |
-| **Business Analyzer** | `/business-analyzer` | Understanding your business, updates | 2-5 min |
-| **Business Strategy** | `/business-strategy` | Strategic planning, channel priorities | 5-10 min |
-| **SEO & Content** | `/seo-content` | Organic visibility, content strategy | 5-10 min |
-| **Paid Advertising** | `/paid-ads` | Paid campaigns across platforms | 5-10 min |
-| **Social Media** | `/social-media` | Social presence and engagement | 5-10 min |
-| **Email Marketing** | `/email-marketing` | Email campaigns and automation | 5-10 min |
+### Core & Strategy
+| Agent | Command | Best For |
+|-------|---------|----------|
+| **Business Brain** | `/business-brain` | Complex requests, multi-agent coordination |
+| **Business Analyzer** | `/business-analyzer` | Understanding your business, creating profile |
+| **Business Strategy** | `/business-strategy` | Strategic planning, channel priorities |
+| **Run** | `/run` | Quick business analysis launcher |
+
+### Content & Email
+| Agent | Command | Best For |
+|-------|---------|----------|
+| **Newsletter Creator** | `/newsletter-creator` | Newsletter strategy, growth, content |
+| **Email Copywriter** | `/email-copywriter` | Email campaigns, sequences, copy |
+| **Persona Content Generator** | `/persona-content-generator` | Persona-targeted content |
+| **Topical Authority Builder** | `/topical-authority` | Topic clusters, authority content |
+
+### SEO & Organic
+| Agent | Command | Best For |
+|-------|---------|----------|
+| **SEO & Content** | `/seo-content` | Overall SEO & content strategy |
+| **On-Page SEO** | `/on-page-seo` | Technical on-page optimization |
+| **Backlink Outreach** | `/backlink-outreach` | Link building, outreach campaigns |
+
+### Paid Advertising
+| Agent | Command | Best For |
+|-------|---------|----------|
+| **Paid Advertising Brain** | `/paid-advertising-brain` | Multi-platform ad orchestration |
+| **Paid Ads (General)** | `/paid-ads` | General paid advertising strategy |
+| **Meta Ads Architect** | `/meta-ads-architect` | Facebook & Instagram ads |
+| **Google Ads Architect** | `/google-ads-architect` | Google Search, Shopping, PMax |
+| **Apple Search Ads** | `/apple-search-ads` | iOS app user acquisition |
+| **PMax Creative Generator** | `/pmax-creative-generator` | Performance Max assets |
+| **Ad Creative Brainstormer** | `/ad-creative-brainstormer` | Ad creative concepts |
+
+### Social Media
+| Agent | Command | Best For |
+|-------|---------|----------|
+| **LinkedIn Authority** | `/linkedin-authority` | LinkedIn thought leadership |
+| **Twitter Growth** | `/twitter-growth` | Twitter/X growth & engagement |
+| **TikTok Trend Mapper** | `/tiktok-trend-mapper` | TikTok trends & content |
+| **Comment & DM Engagement** | `/comment-dm-engagement` | Social engagement strategies |
 
 ---
 
